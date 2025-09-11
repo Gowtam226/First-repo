@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WebDriver Tests">
+    <test name="Selenium Tests">
+        <classes>
+            <class name="com.automation.practise.TestNG.FirstTestNG"/> <!-- Case-sensitive! -->
+             <class name="com.automation.practise.TestNG.LoginViaTestNG"/>
+        </classes>
+    </test>
+</suite>

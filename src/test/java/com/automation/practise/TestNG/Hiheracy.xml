@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WebDriver dfh">
+    <test name="Selenium Hiheracy">
+        <classes>
+            <class name="com.automation.practise.TestNG.Hiheracy"/> <!-- Case-sensitive! -->
+        </classes>
+    </test>
+</suite>
